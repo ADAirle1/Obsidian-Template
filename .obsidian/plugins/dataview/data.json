@@ -1,14 +1,12 @@
 {
-  "enableJavaScript": true,
   "enableInlineDataview": true,
   "enableDataviews": true,
   "refreshInterval": 2500,
   "showResultCount": true,
-  "warnOnEmptyResult": true,
+  "warnOnEmptyResult": false,
   "defaultView": "TABLE",
   "dateFormat": "YYYY-MM-DD",
   "dateTimeFormat": "YYYY-MM-DD HH:mm",
-  "index": {
-    "enabled": true
-  }
+  "enableDataviewJs": true,
+  "enableInlineDataviewJs": true
 }
