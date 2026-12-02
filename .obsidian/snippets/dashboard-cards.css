@@ -449,6 +449,69 @@
 }
 .dash-error code { font-family: var(--font-monospace); font-size: 11px; }
 
+/* ============================================================
+   交互态：让每个卡片可点击、可操作
+   ============================================================ */
+.dashboard [data-act] { cursor: pointer; }
+.dashboard [data-act="open"]:hover,
+.dashboard [data-act="tab"]:hover { background: var(--background-modifier-hover); }
+
+/* 统计卡 / 本周数据 / 方向卡：hover 高亮边框 */
+.dash-stat[data-act]:hover,
+.dash-panel[data-act]:hover,
+.dash-direction[data-act]:hover { border-color: var(--interactive-accent); }
+
+/* 今日焦点：卡片头可点 */
+.dash-card-head[data-act]:hover .dash-card-name { color: var(--text-accent); }
+
+/* 任务行：可勾选 + 可点击打开 */
+.dash-task:hover { background: var(--background-modifier-hover); border-radius: var(--radius-s, 6px); }
+.dash-check {
+  flex: 0 0 13px;
+  width: 13px;
+  height: 13px;
+  margin: 0;
+  accent-color: var(--interactive-accent);
+  cursor: pointer;
+  transform: translateY(1px);
+}
+.dash-task:has(.dash-check:checked) .dash-task-text {
+  color: var(--text-faint);
+  text-decoration: line-through;
+}
+
+/* 快速添加：真实输入框 */
+.dash-input {
+  width: 100%;
+  font-family: var(--font-sans);
+  outline: none;
+}
+.dash-input:focus {
+  border-color: var(--interactive-accent);
+  border-style: solid;
+  color: var(--text-normal);
+}
+.dash-input::placeholder { color: var(--text-faint); }
+
+/* 优先级 / 模块切换 chips */
+.dash-chip[data-act]:hover { border-color: var(--interactive-accent); color: var(--text-normal); }
+.dash-chip.on {
+  color: var(--text-on-accent);
+  background: var(--interactive-accent);
+  border-color: var(--interactive-accent);
+}
+
+/* 按钮 hover */
+.dash-btn[data-act]:hover { border-color: var(--interactive-accent); color: var(--text-normal); }
+
+/* 标签栏 active（筛选态） */
+.dash-tab.active {
+  color: var(--text-accent);
+  background: var(--background-secondary);
+  font-weight: 500;
+}
+.dash-more:hover { color: var(--text-accent); }
+
 /* ---------------- 响应式 ---------------- */
 @container (max-width: 1100px) {
   .dash-focus-cards { grid-template-columns: repeat(3, 1fr); }
