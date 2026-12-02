@@ -5,11 +5,20 @@
    切换主题/明暗模式时自动跟随，不写死任何颜色
    ============================================================ */
 
+/* 让含仪表盘的页面铺满编辑区，突破 Obsidian 默认"可读行长度"(约700px)限制。
+   用 :has() 限定只影响首页，其他笔记保持原有阅读宽度不变。 */
+.markdown-preview-view:has(.dashboard) .markdown-preview-sizer,
+.markdown-source-view:has(.dashboard) .cm-content {
+  max-width: none;
+}
+
 .dashboard {
   container-type: inline-size;
   font-family: var(--font-sans);
   color: var(--text-normal);
   line-height: 1.5;
+  max-width: 1400px;
+  margin: 0 auto;
 }
 
 .dashboard * { box-sizing: border-box; }
