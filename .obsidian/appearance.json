@@ -1,5 +1,6 @@
 {
-  "cssTheme": "Blue Topaz",
+  "showRibbon": false,
+  "cssTheme": "Primary",
   "theme": "moonstone",
   "enabledCssSnippets": [
     "header-bottom-spacing"

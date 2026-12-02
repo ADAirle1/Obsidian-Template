@@ -20,3 +20,5 @@ Thumbs.db
 agent/learning_progress.json
 agent/__pycache__/
 *.pyc
+# 冗余嵌套层备份（不纳入同步）
+.template-source-backup/
