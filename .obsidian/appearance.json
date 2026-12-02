@@ -1,8 +1,9 @@
 {
   "showRibbon": false,
-  "cssTheme": "Primary",
+  "cssTheme": "AnuPpuccin",
   "theme": "moonstone",
   "enabledCssSnippets": [
     "header-bottom-spacing"
-  ]
+  ],
+  "nativeMenus": false
 }

@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "README.md",
+                "file": "Obsidian/教程.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "README"
+              "title": "教程"
             }
           }
         ]
@@ -71,7 +71,10 @@
             "type": "leaf",
             "state": {
               "type": "bookmarks",
-              "state": {},
+              "state": {
+                "showSearch": false,
+                "searchQuery": ""
+              },
               "icon": "lucide-bookmark",
               "title": "书签"
             }
@@ -80,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 300
+    "width": 200
   },
   "right": {
     "id": "8690fabddddba01a",
@@ -112,12 +115,12 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "README.md",
+                "file": "Obsidian/教程.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
               "icon": "links-going-out",
-              "title": "README 的出链列表"
+              "title": "出链"
             }
           },
           {
@@ -126,7 +129,7 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "README.md",
+                "file": "Obsidian/教程.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -136,7 +139,7 @@
                 "unlinkedCollapsed": true
               },
               "icon": "links-coming-in",
-              "title": "自律 的反向链接列表"
+              "title": "反向链接"
             }
           },
           {
@@ -145,9 +148,9 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "README.md",
+                "file": "Obsidian/教程.md",
                 "followCursor": false,
-                "showSearch": true,
+                "showSearch": false,
                 "searchQuery": ""
               },
               "icon": "lucide-list",
@@ -166,17 +169,21 @@
             "id": "4b3b70b4834aa4c9",
             "type": "leaf",
             "state": {
-              "type": "graph",
-              "state": {},
-              "icon": "lucide-git-fork",
-              "title": "关系图谱"
+              "type": "markdown",
+              "state": {
+                "file": "README.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "README"
             }
           }
         ]
       }
     ],
     "direction": "horizontal",
-    "width": 552.5
+    "width": 275.0999755859375
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -196,10 +203,12 @@
   },
   "active": "7d437ec5d7b4aeea",
   "lastOpenFiles": [
+    "Obsidian/讲解思路.md",
     "Obsidian/教程.md",
-    "Obsidian/assets/Pasted image 20260202230956.png",
-    "Obsidian/assets/Pasted image 20260202230917.png",
     "README.md",
-    "Obsidian/讲解思路.md"
+    "未命名.md",
+    "Obsidian/assets/Pasted image 20260202230956.png",
+    "Obsidian/assets/Pasted image 20260114204533.png",
+    "Obsidian/assets/Pasted image 20260202230917.png"
   ]
 }
