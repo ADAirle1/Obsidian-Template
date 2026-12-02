@@ -3,7 +3,8 @@
   "cssTheme": "AnuPpuccin",
   "theme": "moonstone",
   "enabledCssSnippets": [
-    "header-bottom-spacing"
+    "header-bottom-spacing",
+    "dashboard-cards"
   ],
   "nativeMenus": false
 }
