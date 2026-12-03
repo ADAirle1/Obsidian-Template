@@ -4,7 +4,7 @@
 
 **1. 英文短文｜The Trap of Wanting Everything**
 
-Many ambitious people are not lazy; they are paralysed by choice. They want to be writers, teachers, lawyers and filmmakers at the same time, so they commit to none of them. Instead of taking action, they spend hours scrolling, watching tutorials and saving images of a dream life. The day ends, but nothing tangible has been done.
+Many ==🟡**ambitious**== people are not lazy; they are paralysed by choice. They want to be writers, teachers, lawyers and filmmakers at the same time, so they commit to none of them. Instead of taking action, they spend hours scrolling, watching tutorials and saving images of a dream life. The day ends, but nothing tangible has been done.
 
 The video explains this with the fig tree analogy from Sylvia Plath's *The Bell Jar*. Each fig on the tree represents a different future. Because choosing one fig means losing all the others, the woman under the tree chooses nothing, until every fig rots and falls. In modern life, this problem is even worse: we can see countless lives online, so the more choices we have, the more anxious and overwhelmed we feel.
 
