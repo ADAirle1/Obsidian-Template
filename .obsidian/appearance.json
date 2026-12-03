@@ -1,10 +1,11 @@
 {
   "showRibbon": false,
-  "cssTheme": "AnuPpuccin",
-  "theme": "moonstone",
+  "cssTheme": "Allium",
+  "theme": "obsidian",
   "enabledCssSnippets": [
     "header-bottom-spacing",
     "dashboard-cards"
   ],
-  "nativeMenus": false
+  "nativeMenus": false,
+  "accentColor": "#58cdd5"
 }

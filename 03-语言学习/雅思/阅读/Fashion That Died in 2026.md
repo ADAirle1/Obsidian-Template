@@ -102,16 +102,16 @@
 
 ## 2　语法要点（8 个）
 
-| # | 句型 | 例句 | 仿写 / 用法 |
-|---|------|------|------------|
-| ① | **虚拟语气** If + 过去式, would… | If one word **were** needed…, it **would** be "chaotic". | If people **were** more critical online, misinformation **would** spread far less quickly. 正式文体 be 动词一律用 were |
-| ② | **not so much A as B** 与其说 A 不如说 B | …is **not so much** the goods **as** the language… | 比 rather than 更有层次；as 后成分须与前面平行 |
-| ③ | **定语从句** that/which 指物、who 指人 | trends **that** vanished…; creators **who** challenge… | 作主语时不可省略；密集使用体现句式多样 |
-| ④ | **过去分词后置定语** | Labubus, once **traded** like stocks, collapsed… | = which were once traded…，简洁高级 |
-| ⑤ | **现在分词作状语**（伴随/结果） | …**leaning** towards a fresh silhouette; …**pointing** to a future… | 句尾逗号隔开，表伴随或自然结果 |
-| ⑥ | **with 复合结构** with + 宾 + 宾补 | …**with** AI videos, music and robots **pointing** to a future… | 宾补可为现在分词/过去分词/介词短语，议论文高频 |
-| ⑦ | **what 主语从句** | **What** defines 2026 is…; question **what** it sees | what = the thing(s) that，开头句利器 |
-| ⑧ | **倒装 + compounded by** | Behind the death **lie** several causes; …**compounded by** AI… | 地点状语置首谓语提前；compounded by=因……而加剧 |
+| 序号  | 句型                                 | 例句                                                                  | 仿写 / 用法                                                                                                       |
+| --- | ---------------------------------- | ------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
+| ①   | **虚拟语气** If + 过去式, would…          | If one word **were** needed…, it **would** be "chaotic".            | If people **were** more critical online, misinformation **would** spread far less quickly. 正式文体 be 动词一律用 were |
+| ②   | **not so much A as B** 与其说 A 不如说 B | …is **not so much** the goods **as** the language…                  | 比 rather than 更有层次；as 后成分须与前面平行                                                                               |
+| ③   | **定语从句** that/which 指物、who 指人      | trends **that** vanished…; creators **who** challenge…              | 作主语时不可省略；密集使用体现句式多样                                                                                           |
+| ④   | **过去分词后置定语**                       | Labubus, once **traded** like stocks, collapsed…                    | = which were once traded…，简洁高级                                                                                |
+| ⑤   | **现在分词作状语**（伴随/结果）                 | …**leaning** towards a fresh silhouette; …**pointing** to a future… | 句尾逗号隔开，表伴随或自然结果                                                                                               |
+| ⑥   | **with 复合结构** with + 宾 + 宾补        | …**with** AI videos, music and robots **pointing** to a future…     | 宾补可为现在分词/过去分词/介词短语，议论文高频                                                                                      |
+| ⑦   | **what 主语从句**                      | **What** defines 2026 is…; question **what** it sees                | what = the thing(s) that，开头句利器                                                                                |
+| ⑧   | **倒装 + compounded by**             | Behind the death **lie** several causes; …**compounded by** AI…     | 地点状语置首谓语提前；compounded by=因……而加剧                                                                               |
 
 ---
 
