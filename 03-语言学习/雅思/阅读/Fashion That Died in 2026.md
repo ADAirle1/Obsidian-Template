@@ -11,18 +11,18 @@
 
 博主用 *chaotic*（混乱）概括 2026 年，指出这一年的趋势更多由语言、科技与娱乐驱动，而非实物商品本身。
 
-| 类别 | 趋势 | 核心观点 |
-|------|------|----------|
-| 已消亡 1 | Labubus（拉布布） | 炒作不持久、过度饱和、缺乏创新 |
-| 已消亡 2 | Wide leg jeans（阔腿牛仔裤） | 行业与算法转向新廓形；"死了"≠扔掉，而是不再主推 |
-| 已消亡 3 | Explore page fit（探索页穿搭） | 算法时尚暴涨暴跌，如伊卡洛斯飞得太高 |
-| 已消亡 4 | Sincerity（真诚） | 万事被"梗化"和 AI 化；疫情、批判思维缺失、绝望感、平台机制共同造成 |
-| 已消亡 5 | Chic（时髦） | 被当作"内容钩子"滥用，词义被掏空 |
-| 已消亡 6 | Quiet luxury（静奢风） | 被 90 年代怀旧取代（90s minimalism 上位） |
-| 已消亡 7 | Human creativity（人类创造力） | AI 创造力超越人类的"第一块棺材钉" |
-| 边缘 1 | Ballet flats（芭蕾平底鞋） | 统治地位现裂痕，行业想推 jazz shoes |
-| 边缘 2 | Cinematic marketing（电影感营销） | 创作者用叙事化视频提升竞争力 |
-| 边缘 3 | Running culture（跑步文化） | 社媒趋势退潮，但作为健康生活方式仍值得肯定 |
+| 类别    | 趋势                         | 核心观点                                 |
+| ----- | -------------------------- | ------------------------------------ |
+| 已消亡 1 | Labubus（拉布布）               | 炒作不持久、过度饱和、缺乏创新                      |
+| 已消亡 2 | Wide leg jeans（阔腿牛仔裤）      | 行业与算法转向新廓形；"死了"≠扔掉，而是不再主推            |
+| 已消亡 3 | Explore page fit（探索页穿搭）    | 算法时尚暴涨暴跌，如伊卡洛斯飞得太高                   |
+| 已消亡 4 | Sincerity（真诚）              | 万事被"梗化"和 AI 化；疫情、批判思维缺失、绝望感、平台机制共同造成 |
+| 已消亡 5 | Chic（时髦）                   | 被当作"内容钩子"滥用，词义被掏空                    |
+| 已消亡 6 | Quiet luxury（静奢风）          | 被 90 年代怀旧取代（90s minimalism 上位）       |
+| 已消亡 7 | Human creativity（人类创造力）    | AI 创造力超越人类的"第一块棺材钉"                  |
+| 边缘 1  | Ballet flats（芭蕾平底鞋）        | 统治地位现裂痕，行业想推 jazz shoes              |
+| 边缘 2  | Cinematic marketing（电影感营销） | 创作者用叙事化视频提升竞争力                       |
+| 边缘 3  | Running culture（跑步文化）      | 社媒趋势退潮，但作为健康生活方式仍值得肯定                |
 
 ---
 
@@ -144,22 +144,24 @@
 
 ---
 
-## 4　中英对照精读（陪读蛙机翻勘误）
+## 4　实用句精读（雅思写作可迁移）
 
-> 对照"机翻"与"润色"，练习警惕机器翻译、结合语境理解。时间戳可点开跳到对应句子。
+> 挑出视频里最值得借鉴的 10 个句子，配准确译文与解析。时间戳可点开跳到原句。重点看句型和地道表达如何迁移到 Task 2 作文。
 
-| # | 时间 | 英文原句 | 陪读蛙机翻 | 准确润色 | 语言点 / 勘误 |
-|---|------|---------|-----------|---------|--------------|
-| 1 | [00:00](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=0s) | If I had to use one word to describe 2026, that word would be *chaotic*. | 如果要用一个词来形容2026年，那就是"混乱"。 | 如果要用一个词形容 2026 年，那便是"混乱"。 | 虚拟语气 If I had to…, would be… |
-| 2 | [00:11](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=11s) | From Gen Z's obsession with *China maxing* to data centers popping up *like weeds*. | 从 Z 世代对**中国极限**的痴迷，到数据中心**如杂草般冒出来**。 | 从 Z 世代对"**中国化**"的痴迷，到如**雨后春笋**般冒出的数据中心。 | ⚠️ China maxing 是网络俚语非"中国极限"；like weeds→"雨后春笋"更地道 |
-| 3 | [00:28](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=28s) | There are trends, whether we wanted them to or not, that have disappeared from the *zeitgeist*. | 有些趋势，无论我们是否愿意，都已经从**时代精神**中消失了。 | 有些潮流，无论我们愿不愿意，都已从**时代风潮**中消退。 | whether…or not 让步插入语；zeitgeist 文化类高频 |
-| 4 | [01:40](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=100s) | Reason number one: *hype* doesn't last forever. LA Bubba's weren't your typical kid's old-fashioned accessory toy. | 第一个热潮不会永远持续的原因。**洛杉矶的Bubba**可不是你那种典型的儿童老式配饰玩具。 | 原因一：**热度**不会永远持续。**拉布布**(Labubu) 不是你印象里那种老式儿童配饰玩具。 | ⚠️ LA Bubba 应为 **Labubu（拉布布）** |
-| 5 | [02:28](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=148s) | It had become a *lose-lose situation*. The hype was a big reason why people bought in the first place. | 这已经变成了**两败俱伤**的局面。热潮是人们最初购买的重要原因之一。 | 这已成**双输局面**。热度正是人们当初入手的主因。 | lose-lose 双输（对比 win-win）；buy in 入手 |
-| 6 | [06:33](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=393s) | 2026 marked the death of *sincerity* and being *genuine* in the online fashion landscape. | 2026年标志着线上时尚领域**真诚与真诚的终结**。 | 2026 年标志着网络时尚领域中**真诚与本真**的消亡。 | ⚠️ sincerity / genuine 近义强调，不应都译"真诚"；landscape=领域 |
-| 7 | [12:53](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=773s) | But in 2026, *quiet luxury* got quiet and was replaced by *90s minimalism*. | 但在2026年，**安静的奢华**逐渐消退，取而代之的是90年代的极简主义。 | 但到了 2026 年，**静奢风**日渐沉寂，被 **90 年代极简风**取而代之。 | ⚠️ quiet luxury 通行译法"静奢风"；be replaced by 被取代 |
-| 8 | [13:53](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=833s) | 2026 marks the first major *nail in the coffin* for AI creativity overtaking human creativity. | 2026年标志着AI创造力超越人类创造力的首个重大**钉子**。 | 2026 年标志着 AI 创造力超越人类创造力进程中的**首个重大转折**。 | ⚠️ nail in the coffin 是习语"加速灭亡的因素"，不能直译"钉子" |
+| # | 时间 | 英文原句 | 中文释义 | 解析（句型 / 词汇 / 用法） |
+|---|------|---------|---------|--------------------------|
+| 1 | [00:00](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=0s) | If I had to use one word to describe 2026, that word would be *chaotic*. | 如果要用一个词形容 2026 年，那便是"混乱"。 | **虚拟语气** If + 过去式, would + 动原，对现在假设。开头提出观点的利器；chaotic → chaos (n.) |
+| 2 | [00:28](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=28s) | There are trends, **whether we wanted them to or not**, that have disappeared from the *zeitgeist*. | 有些潮流，无论我们愿不愿意，都已从时代风潮中消退。 | whether…or not 让步插入语，夹在定语从句中；zeitgeist 时代精神（德语借词），文化类话题高频 |
+| 3 | [00:43](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=43s) | trends that are either **on their way out** or could be **here for the long haul**. | 这些潮流要么日渐式微，要么可能长期留存。 | on their way out = 即将过时；here for the long haul = 长期存在。一对地道反义习语，适合趋势类作文 |
+| 4 | [02:06](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=126s) | The hype was getting **so** big **that** a secondary market was forming around the toys. | 炒作愈演愈烈，以至于这些玩具周围形成了二级市场。 | so…that… 结果状语从句；secondary market 经济类词汇，可用于消费文化话题 |
+| 5 | [02:28](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=148s) | It had become a **lose-lose situation**. The hype was a big reason **why** people bought in the first place. | 这已成双输局面。热度正是人们当初入手的主因。 | lose-lose 双输（对比 win-win）；the reason why… 定语从句；buy in = 买入/入手 |
+| 6 | [06:23](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=383s) | With the analogy of Icarus, it's like these fits just **flew too close to the sun**. | 用伊卡洛斯的比喻来说，这些穿搭就像飞得离太阳太近。 | **文化典故** fly too close to the sun = 因野心过度而毁灭。比喻暴涨暴跌的算法时尚，写作中很有画面感 |
+| 7 | [06:48](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=408s) | **What's** happened for 2026 is that 2026 trends are more the *byproduct* of language. | 2026 年的情况是，这一年的趋势更多是语言的副产品。 | what 引导主语从句 + is that 表语从句；byproduct 副产品。因果论证的高级骨架 |
+| 8 | [08:18](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=498s) | The algorithm **maps** your interest and shows you exactly **what** you want to see. | 算法勾勒你的兴趣图谱，精准推送你想看的内容。 | map 作动词 = 绘制/勾勒；what 引导宾语从句。科技/社交媒体话题常用 |
+| 9 | [09:41](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=581s) | Common denominator is attention, and **however** you can get that attention, **the better**. | 共同点就是注意力，而无论用什么方式获得关注，越多越好。 | however…, the better = 无论怎样……都越好，省略式比较结构；common denominator 共同点 |
+| 10 | [13:53](https://www.youtube.com/watch?v=nX8CCEFr9rs&t=833s) | 2026 marks the first major **nail in the coffin** for AI creativity **overtaking** human creativity. | 2026 年标志着 AI 创造力超越人类创造力进程中的首个重大转折。 | a nail in the coffin = 加速灭亡的因素；overtake = 超越（动名词作介词宾语）。科技话题收尾句 |
 
-> 用法：先遮住后两栏自己翻译，再对照。⚠️ 标出的 5 处是机翻典型坑——专有名词、网络俚语、近义词、固定译法、英语习语。"结合语境推断词义"正是雅思阅读核心能力。
+> **用法：** 精读时先遮住后两栏自己译，再对照。优先记住 ①虚拟语气 ②what 从句 ③so…that ④the reason why 这四类可直接搬进雅思作文的骨架，以及 on the way out / long haul / nail in the coffin / fly too close to the sun 四个地道表达。
 
 ### 字幕附件
 
