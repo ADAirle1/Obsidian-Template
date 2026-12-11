@@ -39,16 +39,26 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "00-导航/首页.md",
+                "file": "06-模板/雅思练习模板.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "首页"
+              "title": "雅思练习模板"
+            }
+          },
+          {
+            "id": "ca66ad5518759f42",
+            "type": "leaf",
+            "state": {
+              "type": "graph",
+              "state": {},
+              "icon": "lucide-git-fork",
+              "title": "关系图谱"
             }
           }
         ],
-        "currentTab": 2
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -145,7 +155,6 @@
             "state": {
               "type": "outgoing-link",
               "state": {
-                "file": "00-导航/首页.md",
                 "linksCollapsed": false,
                 "unlinkedCollapsed": true
               },
@@ -159,7 +168,6 @@
             "state": {
               "type": "backlink",
               "state": {
-                "file": "00-导航/首页.md",
                 "collapseAll": false,
                 "extraContext": false,
                 "sortOrder": "alphabetical",
@@ -178,7 +186,6 @@
             "state": {
               "type": "outline",
               "state": {
-                "file": "00-导航/首页.md",
                 "followCursor": false,
                 "showSearch": false,
                 "searchQuery": ""
@@ -187,7 +194,8 @@
               "title": "大纲"
             }
           }
-        ]
+        ],
+        "currentTab": 1
       },
       {
         "id": "84321158e214785f",
@@ -228,8 +236,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 280.699951171875
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -247,17 +254,21 @@
       "obsidian-weread-plugin:打开微信读书书架": false
     }
   },
-  "active": "062aff4d72ac9f41",
+  "active": "ca66ad5518759f42",
   "lastOpenFiles": [
+    "02-微信读书/阅后整理/鱼王-维克托·阿斯塔菲耶夫.md",
+    "02-微信读书/阅读进行/鱼王-维克托·阿斯塔菲耶夫.md",
+    "02-微信读书/阅读进行/奥本海默传（诺兰导演电影《奥本海默》 灵感来源、普利策奖获奖传记）-【美】凯·伯德 【美】马丁·J.舍温.md",
+    "06-模板/雅思练习模板.md",
+    "00-导航/首页.md",
+    "未命名",
     "00-导航/任务收件箱.md",
     "01-语言学习/雅思/阅读/why you want to do everything so you do nothing, and how to fix it.md",
     "02-微信读书/阅后整理",
     "02-微信读书/阅读进行/中西文化风物志-严明.md",
     "02-微信读书/阅读进行/造房子-王澍.md",
     "02-微信读书/阅读进行/自深深处-【爱尔兰】奥斯卡·王尔德.md",
-    "02-微信读书/阅读进行/鱼王-维克托·阿斯塔菲耶夫.md",
     "02-微信读书/阅读进行/如果在冬夜，一个旅人-伊塔洛·卡尔维诺.md",
-    "02-微信读书/阅读进行/奥本海默传（诺兰导演电影《奥本海默》 灵感来源、普利策奖获奖传记）-【美】凯·伯德 【美】马丁·J.舍温.md",
     "02-微信读书/阅读进行/头号书迷（斯蒂芬·金作品系列）-【美】斯蒂芬·金.md",
     "02-微信读书/阅读进行/黄色墙纸：吉尔曼女性小说选（果麦经典）-【美】夏洛特·珀金斯·吉尔曼.md",
     "02-微信读书/奥本海默传（诺兰导演电影《奥本海默》 灵感来源、普利策奖获奖传记）-【美】凯·伯德 【美】马丁·J.舍温.md",
@@ -271,18 +282,15 @@
     "02-微信读书/头号书迷（斯蒂芬·金作品系列）-【美】斯蒂芬·金.md",
     "06-模板/项目模板.md",
     "02-微信读书/如果在冬夜，一个旅人-伊塔洛·卡尔维诺.md",
-    "00-导航/首页.md",
     "01-语言学习/雅思/写作/写作.md",
     "02-微信读书/语言学习总览.md",
     "02-微信读书",
     "01-语言学习/语言学习总览.md",
-    "03-语言学习/语言学习总览.md",
     "03-语言学习",
     "01-语言学习/雅思/阅读",
     "01-语言学习/雅思/写作",
     "01-语言学习/雅思",
     "01-语言学习",
-    "assets/Fashion That Died in 2026-英文字幕.srt",
-    "assets/Fashion That Died in 2026-英文字幕.txt"
+    "assets/Fashion That Died in 2026-英文字幕.srt"
   ]
 }
