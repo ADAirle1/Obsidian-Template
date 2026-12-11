@@ -81,10 +81,23 @@
   "cookieRefreshInterval": 12,
   "scheduledSyncToggle": true,
   "scheduledSyncInterval": 60,
-  "lastSyncTime": 1796997608320,
+  "lastSyncTime": 1797001208513,
   "lastSyncBookCount": 0,
   "lastSyncBookTitles": [],
   "syncLogs": [
+    {
+      "id": "sync-1797001208229",
+      "timestamp": 1797001208229,
+      "totalBooks": 8,
+      "syncedBooks": 0,
+      "skippedBooks": 0,
+      "failedBooks": 0,
+      "failures": [],
+      "cancelled": false,
+      "duration": 0.282,
+      "notes": [],
+      "success": true
+    },
     {
       "id": "sync-1796997608037",
       "timestamp": 1796997608037,
