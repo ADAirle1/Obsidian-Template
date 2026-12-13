@@ -81,10 +81,23 @@
   "cookieRefreshInterval": 12,
   "scheduledSyncToggle": true,
   "scheduledSyncInterval": 60,
-  "lastSyncTime": 1797156779941,
+  "lastSyncTime": 1797160379936,
   "lastSyncBookCount": 0,
   "lastSyncBookTitles": [],
   "syncLogs": [
+    {
+      "id": "sync-1797160379663",
+      "timestamp": 1797160379663,
+      "totalBooks": 8,
+      "syncedBooks": 0,
+      "skippedBooks": 0,
+      "failedBooks": 0,
+      "failures": [],
+      "cancelled": false,
+      "duration": 0.273,
+      "notes": [],
+      "success": true
+    },
     {
       "id": "sync-1797156779666",
       "timestamp": 1797156779666,
@@ -241,60 +254,6 @@
       "cancelled": false,
       "duration": 0.138,
       "notes": [],
-      "success": true
-    },
-    {
-      "id": "sync-1796320472418",
-      "timestamp": 1796320472418,
-      "totalBooks": 8,
-      "syncedBooks": 8,
-      "skippedBooks": 0,
-      "failedBooks": 0,
-      "failures": [],
-      "cancelled": false,
-      "duration": 5.362,
-      "notes": [
-        {
-          "bookId": "3300175060",
-          "title": "黄色墙纸：吉尔曼女性小说选（果麦经典）",
-          "filePath": "02-微信读书/黄色墙纸：吉尔曼女性小说选（果麦经典）-【美】夏洛特·珀金斯·吉尔曼.md"
-        },
-        {
-          "bookId": "3300060718",
-          "title": "头号书迷（斯蒂芬·金作品系列）",
-          "filePath": "02-微信读书/头号书迷（斯蒂芬·金作品系列）-【美】斯蒂芬·金.md"
-        },
-        {
-          "bookId": "3300069491",
-          "title": "奥本海默传（诺兰导演电影《奥本海默》 灵感来源、普利策奖获奖传记）",
-          "filePath": "02-微信读书/奥本海默传（诺兰导演电影《奥本海默》 灵感来源、普利策奖获奖传记）-【美】凯·伯德 【美】马丁·J.舍温.md"
-        },
-        {
-          "bookId": "24953413",
-          "title": "如果在冬夜，一个旅人",
-          "filePath": "02-微信读书/如果在冬夜，一个旅人-伊塔洛·卡尔维诺.md"
-        },
-        {
-          "bookId": "927832",
-          "title": "鱼王",
-          "filePath": "02-微信读书/鱼王-维克托·阿斯塔菲耶夫.md"
-        },
-        {
-          "bookId": "853104",
-          "title": "自深深处",
-          "filePath": "02-微信读书/自深深处-【爱尔兰】奥斯卡·王尔德.md"
-        },
-        {
-          "bookId": "29192679",
-          "title": "造房子",
-          "filePath": "02-微信读书/造房子-王澍.md"
-        },
-        {
-          "bookId": "26460646",
-          "title": "中西文化风物志",
-          "filePath": "02-微信读书/中西文化风物志-严明.md"
-        }
-      ],
       "success": true
     }
   ],
