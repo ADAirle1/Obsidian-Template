@@ -196,7 +196,8 @@
       }
     ],
     "direction": "horizontal",
-    "width": 280.699951171875
+    "width": 280.699951171875,
+    "collapsed": true
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -214,7 +215,7 @@
       "obsidian-weread-plugin:打开微信读书书架": false
     }
   },
-  "active": "c38f5f8c18c63b25",
+  "active": "dbe4abd95e00c4ea",
   "lastOpenFiles": [
     "02-微信读书/阅后整理/鱼王-维克托·阿斯塔菲耶夫.md",
     "02-微信读书/阅读进行/鱼王-维克托·阿斯塔菲耶夫.md",
