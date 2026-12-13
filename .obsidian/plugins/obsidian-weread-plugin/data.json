@@ -81,10 +81,23 @@
   "cookieRefreshInterval": 12,
   "scheduledSyncToggle": true,
   "scheduledSyncInterval": 60,
-  "lastSyncTime": 1797160379936,
+  "lastSyncTime": 1797163979949,
   "lastSyncBookCount": 0,
   "lastSyncBookTitles": [],
   "syncLogs": [
+    {
+      "id": "sync-1797163979667",
+      "timestamp": 1797163979667,
+      "totalBooks": 8,
+      "syncedBooks": 0,
+      "skippedBooks": 0,
+      "failedBooks": 0,
+      "failures": [],
+      "cancelled": false,
+      "duration": 0.281,
+      "notes": [],
+      "success": true
+    },
     {
       "id": "sync-1797160379663",
       "timestamp": 1797160379663,
@@ -240,19 +253,6 @@
       "failures": [],
       "cancelled": false,
       "duration": 0.123,
-      "notes": [],
-      "success": true
-    },
-    {
-      "id": "sync-1796321821544",
-      "timestamp": 1796321821544,
-      "totalBooks": 8,
-      "syncedBooks": 0,
-      "skippedBooks": 0,
-      "failedBooks": 0,
-      "failures": [],
-      "cancelled": false,
-      "duration": 0.138,
       "notes": [],
       "success": true
     }
